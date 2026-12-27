@@ -6,7 +6,6 @@ assets:
   secring.gpg: llorllale/home#assets/secring.gpg
 architect:
   - llorllale
-  - victornoel
 merge:
   script: |
     pdd -f /dev/null
